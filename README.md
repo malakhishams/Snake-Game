@@ -26,7 +26,7 @@ Guide your snake around the grid and collect glowing pixel diamonds to grow long
 1. Clone the repository:
    ```bash
    git clone https://github.com/malakhishams/Snake-Game.git
-   cd snake-diamond
+   cd Snake-Game
    ```
 
 2. Install dependencies:
@@ -51,7 +51,7 @@ Guide your snake around the grid and collect glowing pixel diamonds to grow long
 ## Project Structure
 
 ```
-snake-diamond/
+Snake-Game/
 │
 ├── assets/
 │   ├── diamond.png        # Diamond collectible sprite
